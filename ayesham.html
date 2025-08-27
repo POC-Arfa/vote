@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Democracy: A Manifesto for Online Voting</title>
+    <link rel="stylesheet" href="ayesham.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-vote-yea"></i>
+                <span>VoteChain</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#create">Create Manifesto</a></li>
+                <li><a href="#manifesto">About</a></li>
+                <li><a href="#principles">Principles</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#join" class="cta-button">Join the Movement</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+        <div class="hero">
+            <h1>Digital Democracy</h1>
+            <h2>A Manifesto for the Future of Online Voting</h2>
+            <p>Secure. Accessible. Transparent. The future of democratic participation is digital.</p>
+            <a href="#create" class="cta-button">Create Your Manifesto</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="create" class="section candidate-form">
+            <div class="container">
+                <h2>Create Your Manifesto</h2>
+                <form id="manifestoForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="candidateName">Candidate Name:</label>
+                            <input type="text" id="candidateName" name="candidateName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="partyName">Party Name:</label>
+                            <input type="text" id="partyName" name="partyName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="campaignType">Campaign Type:</label>
+                            <select id="campaignType" name="campaignType" required>
+                                <option value="">Select Campaign Type</option>
+                                <option value="local">Local Election</option>
+                                <option value="state">State Election</option>
+                                <option value="national">National Election</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="manifesto">Campaign Promises:</label>
+                            <textarea id="manifesto" name="manifesto" rows="4" required></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="keyIssues">Key Issues:</label>
+                            <textarea id="keyIssues" name="keyIssues" rows="3" required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">Create Manifesto</button>
+                </form>
+            </div>
+        </section>
+        <section id="create" class="section candidate-form">
+            <div class="container">
+                <h2>Create Your Manifesto</h2>
+                <form id="manifestoForm">
+                    <!-- ... existing form fields ... -->
+        
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">Create Manifesto</button>
+                        <button type="button" id="downloadBtn" class="download-btn" disabled>
+                            <i class="fas fa-download"></i> Download Manifesto
+                        </button>
+                    </div>
+                </form>
+        
+                <!-- Add preview section -->
+                <div id="manifestoPreview" class="manifesto-preview hidden">
+                    <h3>Your Manifesto Preview</h3>
+                    <div id="previewContent" class="preview-content"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ... rest of the existing code ... -->
+        
+        <!-- Add JavaScript before closing body tag -->
+        
+
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Online Voting System. All rights reserved.</p>
+    </footer>
+    <!-- ... existing header and nav code ... -->
+
+
+
+</body>
+</html>
